@@ -28,7 +28,11 @@ https://www.facebook.com/media/set/?set=a.10153464741665901&type=3
 
 種種事情令我開始發現，自己車都係自己整最穩陣。
 
-所以便踏上汽車電腦之旅
+所以便踏上汽車電腦之旅, 在討論區開始研究DME起來
+https://www.discuss.com.hk/viewthread.php?tid=26778490
+https://www.bimmerfest.com/threads/winkfp-msv70-zb-switching-branch-update-advices.984639/
+
+亦因為部E90 有好多小毛病，所以輯錄了很多圖片
 https://www.facebook.com/media/set/?set=a.10155442963355901&type=3
 
 ECU playground
@@ -38,10 +42,13 @@ https://www.facebook.com/media/set/?set=a.10155242528675901&type=3
 
 所以原來維修汽車，祗要你肯學，一定有野可以學到
 
-我每天仍在開心學習中
+我每天仍在高興學習中
 
 ## 宗旨
+
+Fixing car with passion, and perform whatever needed, no more or no less.
 
 
 ## 展望
 
+老馬入廠無心機，整完遁地仲識飛
