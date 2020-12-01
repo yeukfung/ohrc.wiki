@@ -6,12 +6,17 @@
 當有了第一部二手車時，有幸得到一位專家朋友幫忙買了人生的特一部IS300, 當時不懂車的我，小小毛病都會很緊張。
 
 開了半年左右，換了一部本田水貨七人車ELYSION，有幸認識一位DIY人仕，我便無事搵野做，假日一有空便去練習，由換BRAKE碟到逆洗波箱，一步步令我加深對汽車維修的基本知識。加上有一次把車交給了車房處理，但最終與我的DIY師兄發現螺絲扭唔實而漏油。 種種事情令我開始發現，自己車都係自己整最穩陣。
+
 ELYSION 的保養系列
+
 https://www.facebook.com/media/set/?set=a.10154180509895901&type=3
 
 一直都住市區的我，最後因為搬了去西貢而家外還有一個平地可以整車及泊車，我便買了一部人生第一部棍波車，一個超過14手數的POLO GTI 6N2。。。
 
-惡夢開始了，但學了很多很多維修的技術，仲要膽粗粗去甩波箱做大修... 跟住仲整左個咸魚翻生計劃
+惡夢開始了，但學了很多很多維修的技術，仲要膽粗粗去甩波箱做大修... 
+
+跟住仲整左個咸魚翻生計劃
+
 https://www.facebook.com/media/set/?set=a.10153464741665901&type=3
 
 然後渣了二年，整到無野好整了，而我老婆話要自動波，部七人車太大架唔喜歡，就換左人生第一部老馬 E90...
@@ -28,14 +33,18 @@ https://www.facebook.com/media/set/?set=a.10153464741665901&type=3
 
 種種事情令我開始發現，自己車都係自己整最穩陣。
 
-所以便踏上汽車電腦之旅, 在討論區開始研究DME起來
+由於自己的專業是寫程式，對電腦比較了解，所以便踏上研究汽車電腦之旅, 在討論區開始研究DME起來
+
 https://www.discuss.com.hk/viewthread.php?tid=26778490
+
 https://www.bimmerfest.com/threads/winkfp-msv70-zb-switching-branch-update-advices.984639/
 
 亦因為部E90 有好多小毛病，所以輯錄了很多圖片
+
 https://www.facebook.com/media/set/?set=a.10155442963355901&type=3
 
 ECU playground
+
 https://www.facebook.com/media/set/?set=a.10155242528675901&type=3
 
 現在回帶，原來自己花了很多很多很多心機及時間在這一方面
