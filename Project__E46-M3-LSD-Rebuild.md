@@ -26,3 +26,14 @@ https://www.instagram.com/p/CIznOQ6BhLU/
 will continue to work on it once I have time
 
 stay tuned.
+
+
+2020-12-17 Some notes for installing the middle pinion gear set
+
+Today I have finally pushed all the bearing out, everything goes smoothly, but some issue will be a little hack if you don't have proper tools
+1. for installation of pinion gear bearing, there are several method, some will freeze the pinion rod, and heat-up the bearing, then can simply put the bearing to the rod without any press, for me, I have to find something that has inner diameter of 46mm to 50mm, and hard enough to support the press, luckily I found that the bushing attached to differential case can fit the purpose nicely.
+
+2. for pressing the pinion gear, if using new crush ring, a huge amount of force has to applied via press to break the crush ring into curve shape, once break in, the pinion gear has no more play, and rotational force is 0.3Nm, which the target is 0.6Nm-0.8Nm, so I will tighten the bolt 10 degree each time and check each time to see how the rotational force increase and my target is 0.6Nm.
+
+3. installing the locking nut is tricky, the previous indy do it wrongly, which we will need to install it as U shape facing outward, and punch two side to the gap area of the flange.
+
