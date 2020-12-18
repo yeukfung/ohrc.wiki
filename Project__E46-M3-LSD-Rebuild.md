@@ -37,3 +37,18 @@ Today I have finally pushed all the bearing out, everything goes smoothly, but s
 
 3. installing the locking nut is tricky, the previous indy do it wrongly, which we will need to install it as U shape facing outward, and punch two side to the gap area of the flange.
 
+2020-12-18 Some notes for installing LSD unit, and rolling torque
+
+* it's found that the rolling torque spec around the web varies, some say 0.6Nm to 0.8Nm, while some say it's valid on used bearing, for new bearing, we should use 1.2Nm up, for the case when I try to torque, I attempt to torque to 0.8Nm, while in some how, it's in 1Nm level, so just between 0.8 to 1.2Nm for new bearing, I am happy with the result (or say no choice :-D)
+
+* during the installation of clutch plates, the difference between used one and new is 1mm!!!, what a big number.
+
+* installation of the freeplay shim is fairly straightforward, just remove the old one and take the new in.
+
+* once everything is installed, torque the hex screen to 8Nm
+
+* then install the crown gear by using plastic hammer to tap into a little bit, which the original screw can start to engage the thread, then put 3 screw in 120 degree separation, and torque it evenly one by one for few turns, until the crown gear is proper in place
+
+* apply the thread lock 243 or 245 , and apply 170Nm of force to the bolt
+
+once above is done, then we are ready to put the gear back in!!!
