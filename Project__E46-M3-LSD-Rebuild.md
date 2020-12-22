@@ -66,4 +66,4 @@ Finally I found a work around, is to rotate the right side, but hold left side, 
 
 * when installing the anti-roll bar, we must take off the right CV join, or else will not be enough space, therefore better to leave that open before the anti-roll bar installation.
 
-after the car started, everything is smooth, quite, and customer reporting nice ride, and instant response on the car, and she shift far much smoother, and it's really a good car now.
+after the car started, everything is smooth, quite, and my friend reporting nice ride, and instant response on the car, and she shift far much smoother, and it's really a good car now.
