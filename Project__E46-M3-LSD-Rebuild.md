@@ -51,4 +51,19 @@ Today I have finally pushed all the bearing out, everything goes smoothly, but s
 
 * apply the thread lock 243 or 245 , and apply 170Nm of force to the bolt
 
+
 once above is done, then we are ready to put the gear back in!!!
+
+
+2020-12-22 Everything is done today
+
+* during the installation of the flange, right hand side with shorter teeth is easy to install, however for the left hand side, the long teeth will across 3 rotation section, and when the time I inserted, only 2 section is able to insert, but left one section out of phase, i was clueless and stucked over half hour.
+Finally I found a work around, is to rotate the right side, but hold left side, then the final section will moved according the right flange, once the alignment is matched, the left flange can be inserted smoothly
+
+* jacking out the front differential bushing isn't fun job, as lack of special tools to handle, but finally using quite a lot of trail and error, i finally managed to take that out, and everything is good
+
+* installing the differential is much better to have 2 ppl help, and also be very careful to insert the propshaft washer carefully, or else try to clean it with brake cleaner, and stick the washer tightly, or else it will drop out
+
+* when installing the anti-roll bar, we must take off the right CV join, or else will not be enough space, therefore better to leave that open before the anti-roll bar installation.
+
+after the car started, everything is smooth, quite, and customer reporting nice ride, and instant response on the car, and she shift far much smoother, and it's really a good car now.
